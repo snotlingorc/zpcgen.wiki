@@ -31,11 +31,14 @@
 Currently races are quite simple.  They have three main parts:
 
 The name of the race:
+
     <Description>Human</Description>
 
 Ability Modifies:
+
     <Modifiers name="Combat Bonus" value="1" />
 
 Traits:
+
     <Traits name="8" value="Blessing In Disguise" />
 
