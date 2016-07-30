@@ -1,4 +1,4 @@
 Welcome to the zpcgen wiki!
 
-* Races Information
+* [Race](Races) Information
 * Profession Information
